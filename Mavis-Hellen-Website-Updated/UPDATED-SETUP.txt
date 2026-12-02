@@ -1,0 +1,50 @@
+MAVIS HELLEN WEBSITE — UPDATED PACKAGE
+
+WHAT'S INCLUDED
+- Existing website design, images, videos, amount choices and currency converter retained.
+- Participant form now collects full name, bank, account name/number, email, phone and optional alternative phone.
+- Selected USD amount and chosen currency are submitted and stored.
+- Supabase Edge Function validates Turnstile and saves the submission.
+- Confirmation email is sent using the Gmail account's SMTP App Password. It clearly says receipt only, not approval/payment.
+- admin.html is a separate login-protected portal for reviewing submissions and changing Pending / Approved / Rejected / Paid status.
+
+IMPORTANT: this package is prepared but NOT deployed. Do not ask participants to submit real banking details until the following setup and tests are complete.
+
+1. DATABASE SECURITY (run once)
+Open Supabase > SQL Editor. Open ADMIN-SETUP.sql from this package, copy all its contents into a new SQL query, and Run.
+This adds missing fields, status, and an allowlist for mavishellen012@gmail.com. It does not expose submissions publicly.
+
+2. CREATE THE ADMIN LOGIN
+In Supabase > Authentication > Users, choose Add user / Create new user.
+Create a user with email mavishellen012@gmail.com and set a strong password. Keep that password private. Do not share it with participants. The admin portal accepts only this allowlisted email.
+
+3. UPDATE THE EDGE FUNCTION
+Open Supabase > Edge Functions > payout-submit > Code.
+Replace the existing index.ts contents with the included supabase/functions/payout-submit/index.ts and click Deploy updates.
+Keep JWT verification enabled. The browser sends the public publishable key; the function uses Supabase's server-side service role key automatically.
+
+4. CHECK SECRETS
+The function expects these existing Edge Function secrets:
+TURNSTILE_SECRET_KEY
+GMAIL_USER = mavishellen012@gmail.com
+GMAIL_APP_PASSWORD = the app password already generated for that same Gmail account
+GMAIL_FROM_NAME = Mavis Hellen
+Do not paste secrets into config.js or share them in screenshots. Do not create or share another app password unless the saved one is wrong.
+
+5. PUBLISH WEBSITE FILES
+Upload the contents of this website folder (not the outer ZIP folder) to the existing Cloudflare Pages project. Keep config.js, index.html, admin.html, script.js, style.css and images in the same published root. The config.js contains only public URL/key/site-key values.
+
+6. TEST BEFORE LAUNCH
+- Submit one test record using an email address you can check.
+- Confirm the record appears in Supabase Table Editor.
+- Confirm the confirmation email arrives and sender displays Mavis Hellen <mavishellen012@gmail.com>.
+- Open https://YOUR-SITE/admin.html and sign in with the admin Gmail and password.
+- Confirm the admin sees the test record and can change its status.
+- Sign out, then verify a participant/anonymous browser cannot see submissions or access the admin data.
+- Delete the test record after testing.
+
+SECURITY
+Never collect card numbers, PINs, OTPs, passwords or online banking credentials. Publish genuine giveaway eligibility, privacy, retention and contact information before collecting payout details. The email is only a submission receipt. An admin status change does not send money automatically.
+
+CONTACT LINKS
+The confirmation email uses the WhatsApp link supplied in the project and Telegram https://t.me/mavis2988 already present in the website's existing contact section. Check both links are still the intended official contacts before publishing.

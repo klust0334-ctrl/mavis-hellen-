@@ -1,0 +1,395 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mavis Hellen's official giveaway information and contact platform.">
+  <title>Mavis Hellen | Official Giveaway</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo"><span>MH</span> MAVIS HELLEN</a>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#giveaway">Giveaway</a>
+    <a href="#proof">Proof</a>
+    <a href="#payout">Payout</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <a href="#contact" class="nav-button">Contact Us ↗</a>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+  <div class="hero-content">
+    <p class="eyebrow">WELCOME TO THE OFFICIAL PLATFORM</p>
+
+    <h1>
+      Sharing Opportunities.
+      <span>Spreading Hope.</span>
+    </h1>
+
+    <p class="hero-description">
+      Welcome to the official giveaway information platform
+      of Mavis Hellen. Explore giveaway information, view
+      authentic updates and contact the official team.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#giveaway" class="gold-button">Explore Giveaway ↗</a>
+      <a href="#payout" class="outline-button">Payout Form</a>
+      <a href="#about" class="outline-button">Discover More</a>
+    </div>
+
+    <p class="hero-note">
+      Always verify announcements through official contact channels.
+    </p>
+  </div>
+
+  <div class="hero-image">
+    <img src="images/mavis hellen 1.jpg" alt="Mavis Hellen"
+         onerror="this.style.display='none';document.getElementById('photoPlaceholder').style.display='grid'">
+
+    <div id="photoPlaceholder" class="photo-placeholder">
+      <span>MH</span>
+      <p>Add Mavis Hellen's photograph</p>
+    </div>
+
+    <div class="image-caption">MAVIS HELLEN</div>
+  </div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about section" id="about">
+
+  <div class="section-heading">
+    <p class="eyebrow">GET TO KNOW HER</p>
+    <h2>About <span>Mavis Hellen</span></h2>
+    <p>
+      Learn more about Mavis Hellen, her activities and
+      the purpose behind her giveaway initiatives.
+    </p>
+  </div>
+
+  <div class="about-content">
+    <div class="about-photo">
+      <img src="images/mavis hellen 2.jpg"
+           alt="Mavis Hellen profile photograph"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+      <div class="photo-placeholder">
+        <span>MH</span>
+        <p>Profile photograph</p>
+      </div>
+    </div>
+
+    <div class="about-text">
+      <h3>A commitment to sharing opportunities</h3>
+      <p>
+        Mavis Hellen's giveaway activities are intended to
+        create opportunities for people. This platform provides
+        information about her announcements and ways to contact
+        her official team.
+      </p>
+      <p>
+        Visitors are encouraged to review genuine announcements,
+        confirm current giveaway conditions and communicate
+        through the official channels.
+      </p>
+      <a href="#contact" class="gold-button">Contact Official Team ↗</a>
+    </div>
+  </div>
+
+</section>
+
+<!-- GIVEAWAY SECTION -->
+<section class="giveaway section" id="giveaway">
+
+  <div class="section-heading">
+    <p class="eyebrow">EXPLORE THE GIVEAWAY</p>
+    <h2>Choose an <span>Amount</span></h2>
+    <p>
+      Select an amount to include in your enquiry.
+      Availability and eligibility must be confirmed by the official team.
+    </p>
+  </div>
+
+  <div class="amount-grid">
+
+    <button class="amount-card active" data-amount="1000">
+      <small>GIVEAWAY OPTION</small>
+      <strong>$1,000</strong>
+      <span>Select Amount ↗</span>
+    </button>
+
+    <button class="amount-card" data-amount="5000">
+      <small>GIVEAWAY OPTION</small>
+      <strong>$5,000</strong>
+      <span>Select Amount ↗</span>
+    </button>
+
+    <button class="amount-card" data-amount="10000">
+      <small>GIVEAWAY OPTION</small>
+      <strong>$10,000</strong>
+      <span>Select Amount ↗</span>
+    </button>
+
+    <button class="amount-card" data-amount="20000">
+      <small>GIVEAWAY OPTION</small>
+      <strong>$20,000</strong>
+      <span>Select Amount ↗</span>
+    </button>
+
+    <button class="amount-card" data-amount="50000">
+      <small>GIVEAWAY OPTION</small>
+      <strong>$50,000</strong>
+      <span>Select Amount ↗</span>
+    </button>
+
+    <button class="amount-card" data-amount="100000">
+      <small>GIVEAWAY OPTION</small>
+      <strong>$100,000</strong>
+      <span>Select Amount ↗</span>
+    </button>
+
+  </div>
+
+  <!-- CURRENCY CONVERTER -->
+  <div class="converter">
+
+    <div>
+      <p class="eyebrow">WORLDWIDE CURRENCY</p>
+      <h3>Convert to your local currency</h3>
+      <p>
+        The reference currency is USD. Choose your preferred
+        currency to view an indicative exchange estimate.
+      </p>
+    </div>
+
+    <div class="converter-box">
+
+      <label>Selected amount</label>
+      <div id="selectedAmount" class="selected-amount">$1,000 USD</div>
+
+      <label for="currency">Choose currency</label>
+
+      <select id="currency">
+        <option value="NGN">Nigerian Naira (NGN)</option>
+        <option value="PHP">Philippine Peso (PHP)</option>
+        <option value="JPY">Japanese Yen (JPY)</option>
+        <option value="GBP">British Pound (GBP)</option>
+        <option value="EUR">Euro (EUR)</option>
+        <option value="CAD">Canadian Dollar (CAD)</option>
+        <option value="AUD">Australian Dollar (AUD)</option>
+        <option value="GHS">Ghanaian Cedi (GHS)</option>
+        <option value="KES">Kenyan Shilling (KES)</option>
+        <option value="INR">Indian Rupee (INR)</option>
+        <option value="ZAR">South African Rand (ZAR)</option>
+        <option value="AED">UAE Dirham (AED)</option>
+        <option value="SAR">Saudi Riyal (SAR)</option>
+        <option value="CNY">Chinese Yuan (CNY)</option>
+        <option value="SGD">Singapore Dollar (SGD)</option>
+        <option value="CHF">Swiss Franc (CHF)</option>
+        <option value="BRL">Brazilian Real (BRL)</option>
+        <option value="MXN">Mexican Peso (MXN)</option>
+        <option value="NZD">New Zealand Dollar (NZD)</option>
+        <option value="KRW">South Korean Won (KRW)</option>
+        <option value="THB">Thai Baht (THB)</option>
+        <option value="IDR">Indonesian Rupiah (IDR)</option>
+        <option value="MYR">Malaysian Ringgit (MYR)</option>
+        <option value="PKR">Pakistani Rupee (PKR)</option>
+        <option value="BDT">Bangladeshi Taka (BDT)</option>
+        <option value="EGP">Egyptian Pound (EGP)</option>
+        <option value="TRY">Turkish Lira (TRY)</option>
+        <option value="RUB">Russian Ruble (RUB)</option>
+        <option value="HKD">Hong Kong Dollar (HKD)</option>
+        <option value="XOF">West African CFA Franc (XOF)</option>
+      </select>
+
+      <div class="conversion-result" id="conversionResult">
+        Loading exchange rate...
+      </div>
+
+      <p class="rate-info" id="rateInfo">
+        Exchange rates are estimates and may change.
+      </p>
+
+    </div>
+  </div>
+
+  <p class="selection-warning">
+    Selecting an amount is an enquiry only. It does not guarantee
+    selection, eligibility or payment.
+  </p>
+
+</section>
+
+<!-- PROOF SECTION -->
+<section class="proof section" id="proof">
+
+  <div class="section-heading">
+    <p class="eyebrow">UPDATES AND EXPERIENCES</p>
+    <h2>Stories & <span>Evidence</span></h2>
+    <p>
+      Review genuine giveaway announcements, photographs
+      and recipient experiences shared with permission.
+    </p>
+  </div>
+
+  <div class="proof-grid">
+
+    <article class="proof-card">
+      <img src="images/winner 1.jpg" alt="Giveaway update"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+      <div class="proof-placeholder">Add authentic giveaway photograph</div>
+      <div class="proof-details">
+        <small>GIVEAWAY UPDATE</small>
+        <h3>Community Update</h3>
+        <p>Add a genuine announcement and its date here.</p>
+      </div>
+    </article>
+
+    <article class="proof-card">
+      <img src="images/winner  2.jpg" alt="Recipient experience"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+      <div class="proof-placeholder">Add authorized recipient photograph</div>
+      <div class="proof-details">
+        <small>RECIPIENT EXPERIENCE</small>
+        <h3>A Community Story</h3>
+        <p>Add a genuine testimonial with the recipient's permission.</p>
+      </div>
+    </article>
+
+    <article class="proof-card">
+      <img src="images/winner 3.jpg" alt="Official announcement"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+      <div class="proof-placeholder">Add official announcement</div>
+      <div class="proof-details">
+        <small>OFFICIAL ANNOUNCEMENT</small>
+        <h3>From Mavis Hellen</h3>
+        <p>Add an announcement visitors can independently verify.</p>
+      </div>
+    </article>
+
+  </div>
+
+</section>
+
+
+<!-- PAYOUT DETAILS -->
+<section class="payout section" id="payout">
+  <div class="section-heading">
+    <p class="eyebrow">PAYOUT INFORMATION</p>
+    <h2>Submit Your <span>Bank Details</span></h2>
+    <p>Only submit these details after you have independently confirmed that you are eligible for an announced payout. Never provide your PIN, password, card details or OTP.</p>
+  </div>
+  <form id="payoutForm" class="payout-form">
+    <label for="payoutFullName">Your full name</label>
+    <input id="payoutFullName" name="full_name" type="text" maxlength="100" autocomplete="name" required>
+    <label for="payoutBank">Bank name</label>
+    <input id="payoutBank" name="bank_name" type="text" maxlength="100" autocomplete="off" required>
+    <label for="payoutAccountName">Account name</label>
+    <input id="payoutAccountName" name="account_name" type="text" maxlength="100" autocomplete="off" required>
+    <label for="payoutAccountNumber">Account number</label>
+    <input id="payoutAccountNumber" name="account_number" type="text" inputmode="numeric" autocomplete="off" maxlength="20" pattern="[0-9 ]{6,24}" required>
+    <label for="payoutEmail">Email address</label>
+    <input id="payoutEmail" name="email" type="email" maxlength="254" autocomplete="email" required>
+    <label for="payoutPhone">Phone number</label>
+    <input id="payoutPhone" name="phone_number" type="tel" maxlength="30" autocomplete="tel" required>
+    <label for="payoutAltPhone">Alternative phone number (optional)</label>
+    <input id="payoutAltPhone" name="alternative_phone" type="tel" maxlength="30" autocomplete="tel">
+    <p class="privacy-note">Selected amount: <strong id="formSelectedAmount">$1,000 USD</strong><br>Selected currency: <strong id="formSelectedCurrency">USD</strong></p>
+    <label class="privacy-consent"><input id="payoutConsent" type="checkbox" required> I confirm I am submitting these details voluntarily for payout processing, and I have read the privacy notice.</label>
+    <div id="turnstileContainer" class="cf-turnstile"></div>
+    <p class="privacy-note">Your details should be accessible only to authorized payout administrators. This form does not ask for your card number, PIN, password or one-time code. Do not submit if you cannot verify this giveaway independently.</p>
+    <button class="gold-button payout-submit" type="submit" id="payoutSubmit">Submit payout details</button>
+    <p id="payoutStatus" class="payout-status" role="status" aria-live="polite"></p>
+  </form>
+  <div id="payoutNextStep" class="payout-next" hidden>
+    <h3>Submission received</h3>
+    <p>Your details were received. A confirmation email will be sent if email delivery succeeds. This is a receipt only, not approval or confirmation of payment. Your bank details will not be added to the message.</p>
+    <div class="contact-buttons">
+      <a href="https://wa.me/message/4WGA5JG2ARZAE1" class="gold-button" target="_blank" rel="noopener noreferrer">CONTACT ON WHATSAPP ↗</a>
+      <a href="https://t.me/mavis2988" class="telegram-button" target="_blank" rel="noopener noreferrer">CONTACT ON TELEGRAM ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact section" id="contact">
+
+  <p class="eyebrow">OFFICIAL COMMUNICATION</p>
+
+  <h2>Let's <span>Connect</span></h2>
+
+  <p>
+    For giveaway information, questions and eligibility details,
+    contact Mavis Hellen through her official communication channels.
+  </p>
+
+  <div class="contact-buttons">
+
+    <a href="https://wa.me/message/4WGA5JG2ARZAE1" id="whatsappButton" class="gold-button" target="_blank" rel="noopener noreferrer">
+      CONTACT ON WHATSAPP ↗
+    </a>
+
+    <a href="https://t.me/mavis2988" id="telegramButton" class="telegram-button" target="_blank" rel="noopener noreferrer">
+      CONTACT ON TELEGRAM ↗
+    </a>
+
+  </div>
+
+  <div class="whatsapp-qr-card" style="max-width:320px;margin:32px auto 0;padding:20px;background:#fff;border-radius:16px;text-align:center;color:#222;">
+    <h3 style="margin:0 0 8px;">WhatsApp QR Code</h3>
+    <p style="margin:0 0 14px;">Scan this code with WhatsApp to open the contact.</p>
+    <a href="https://wa.me/message/4WGA5JG2ARZAE1" target="_blank" rel="noopener noreferrer">
+      <img src="images/whatsapp-qr.jpeg" alt="Mavis Hellen WhatsApp contact QR code" style="display:block;width:100%;max-width:240px;height:auto;margin:0 auto;">
+    </a>
+  </div>
+
+  <p class="contact-note">
+    Always check that you are communicating with the genuine official account.
+  </p>
+
+</section>
+
+<footer>
+  <a href="#" class="logo"><span>MH</span> MAVIS HELLEN</a>
+
+  <p>
+    Official giveaway information and communication platform.
+    Only genuine, authorized information is published here.
+  </p>
+
+  <p>© <span id="year"></span> Mavis Hellen. All rights reserved.</p>
+<p class="privacy-note"><a href="./admin.html">Administrator access</a></p>
+</footer>
+
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script src="./config.js" defer></script>
+<script src="./script.js" defer></script>
+<section class="video-section">
+    <h2>Giveaway Videos</h2>
+
+    <div class="video-gallery">
+        <video controls>
+            <source src="images/winner 4.mp4" type="video/mp4">
+        </video>
+
+        <video controls>
+            <source src="images/winner 5.mp4" type="video/mp4">
+        </video>
+    </div>
+</section>
+</body>
+</html>
